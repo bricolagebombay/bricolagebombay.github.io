@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bricolagebombay.github.io/sitemap.xml
